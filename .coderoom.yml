@@ -1,0 +1,15 @@
+---
+version: 1
+language: "JAVA"
+check:
+  type: "UNIT_TESTS"
+  command: "./gradlew test"
+  workdir: "."
+attempts:
+  max: 5
+privateTests:
+  enabled: true
+  targetPath: "src/test/java"
+scoring:
+  strategy: "PASS_RATE"
+  maxScore: 100.00
