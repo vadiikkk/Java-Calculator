@@ -3,21 +3,24 @@ package calculator;
 public class Calculator {
 
     public double add(double a, double b) {
-       throw new UnsupportedOperationException("Not implemented");
+       return a + b;
     }
 
     public double subtract(double a, double b) {
-        throw new UnsupportedOperationException("Not implemented");
+        return a - b;
     }
 
     public double multiply(double a, double b) {
-        throw new UnsupportedOperationException("Not implemented");
+        return a * b;
     }
 
     /**
      * @throws IllegalArgumentException если делитель равен нулю
      */
     public double divide(double a, double b) {
-        throw new UnsupportedOperationException("Not implemented");
+        if (b == 0) {
+            throw new IllegalArgumentException("Делитель не может быть равен нулю");
+        }
+        return a / b;
     }
 }
